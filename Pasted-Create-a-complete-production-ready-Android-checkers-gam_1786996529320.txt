@@ -1,0 +1,634 @@
+Create a complete, production-ready Android checkers game called "mr.Checkers".
+
+IMPORTANT:
+Do not create a simple demo or mockup. Build a REAL, fully playable mobile game with working game logic, AI, UI, sounds, animations, local saving, statistics, settings, and Android build configuration.
+
+==================================================
+APP INFORMATION
+==================================================
+
+App name: mr.Checkers
+Developer/Author: Azizbek
+Copyright: © 2026 Azizbek
+Version: 1.0.0
+Package ID: com.azizbek.mrcheckers
+
+The About screen must clearly show:
+
+mr.Checkers
+Created by Azizbek
+Copyright © 2026 Azizbek
+Version 1.0.0
+
+Do not use fake certificates, fake ownership claims, hidden tracking, malware, cryptocurrency mining, or unnecessary data collection.
+
+==================================================
+GAME
+==================================================
+
+Create a real 8x8 checkers game.
+
+Include:
+
+- 8x8 board
+- Red and black pieces
+- 12 pieces per player at the start
+- Legal diagonal movement
+- Mandatory captures
+- Multiple/chain captures
+- Correct king/damka promotion
+- Correct king movement
+- Illegal moves blocked
+- Win detection
+- Draw detection
+- Turn detection
+- Legal move highlighting
+- Selected piece highlighting
+- Captured piece tracking
+
+The game rules must actually work, not just look correct.
+
+==================================================
+GAME MODES
+==================================================
+
+Main menu:
+
+🎮 Play vs AI
+👥 2 Players
+📊 Statistics
+⚙️ Settings
+📖 How to Play
+ℹ️ About
+
+Player vs AI:
+- Human vs computer
+- Choose difficulty
+- AI must make legal moves
+- AI must respect mandatory captures
+- AI must correctly perform multiple captures
+
+2 Players:
+- Two people play on the same phone
+- Players alternate turns
+- No internet required
+
+==================================================
+AI
+==================================================
+
+Create a REAL checkers AI.
+
+Difficulty:
+
+EASY:
+- Basic strategy
+- Makes occasional weak decisions
+
+MEDIUM:
+- Stronger move evaluation
+- Searches several moves ahead
+
+HARD:
+- Strong AI
+- Use minimax with alpha-beta pruning or another strong local algorithm
+- Evaluate pieces, kings, captures, mobility, promotion opportunities and board position
+
+The AI must NEVER make illegal moves.
+
+The AI must correctly handle:
+- Mandatory captures
+- Multiple captures
+- King pieces
+- Win/loss conditions
+
+AI calculations must not freeze the user interface.
+
+Show a small "AI is thinking..." indicator when necessary.
+
+==================================================
+GAME UI
+==================================================
+
+Create a professional modern mobile UI.
+
+Main screen should contain:
+
+mr.Checkers logo/title
+
+🎮 Play vs AI
+👥 2 Players
+📊 Statistics
+⚙️ Settings
+📖 How to Play
+ℹ️ About
+
+Game screen:
+
+- Board
+- Current player indicator
+- Captured pieces
+- Pause button
+- Restart button where appropriate
+- Clear legal move indicators
+
+Make the interface responsive for different Android screen sizes.
+
+Support small and large phones.
+
+Optimize for budget/low-end Android devices.
+
+==================================================
+ANIMATIONS
+==================================================
+
+Add smooth lightweight animations:
+
+- Button press
+- Screen transitions
+- Piece movement
+- Piece capture
+- Multiple capture
+- King promotion
+- Win/loss screen
+- Menu transitions
+
+Do not make animations slow or heavy.
+
+==================================================
+SOUND
+==================================================
+
+Add original or properly licensed sound effects.
+
+Sounds:
+
+- Button click
+- Piece selection
+- Piece movement
+- Capture
+- King promotion
+- Win
+- Lose
+- Draw
+
+Settings must allow:
+
+🔊 Sound ON/OFF
+
+The game must work normally with sound disabled.
+
+Do not use copyrighted music.
+
+==================================================
+VIBRATION
+==================================================
+
+Add optional vibration feedback for:
+
+- Piece movement
+- Capture
+- Promotion
+- Game result
+
+Settings:
+
+📳 Vibration ON/OFF
+
+==================================================
+THEMES
+==================================================
+
+Support:
+
+☀️ Light
+🌙 Dark
+📱 System
+
+Apply the theme consistently to every screen.
+
+==================================================
+SETTINGS
+==================================================
+
+Settings screen:
+
+- Sound ON/OFF
+- Vibration ON/OFF
+- Light/Dark/System
+- AI difficulty
+- Other useful game preferences if appropriate
+
+Save settings locally so they remain after restarting the app.
+
+==================================================
+SAVE GAME
+==================================================
+
+Allow the player to continue an unfinished game.
+
+Save locally:
+
+- Board state
+- Piece positions
+- King status
+- Current turn
+- Game mode
+- AI difficulty
+- Other required game state
+
+When reopening:
+
+Continue Game
+
+should restore the previous game.
+
+Also provide:
+
+New Game
+Restart
+Main Menu
+
+If leaving an active game could delete progress, show a confirmation dialog.
+
+==================================================
+STATISTICS
+==================================================
+
+Create a Statistics screen.
+
+Track locally:
+
+- Total games
+- Wins
+- Losses
+- Draws
+- Win percentage
+- Current win streak
+- Best win streak
+- Total captures
+- AI games
+- 2-player games
+- Wins by AI difficulty
+
+Example:
+
+STATISTICS
+
+Games: 25
+Wins: 15
+Losses: 8
+Draws: 2
+Win Rate: 60%
+Current Streak: 3
+Best Streak: 7
+
+Add:
+
+Reset Statistics
+
+with confirmation.
+
+==================================================
+WIN / DRAW SCREEN
+==================================================
+
+When the game ends show a professional result screen.
+
+Examples:
+
+🏆 YOU WIN!
+😔 YOU LOSE
+🤝 DRAW
+
+Show useful game information.
+
+Buttons:
+
+🔄 Play Again
+🏠 Home
+
+Update statistics automatically.
+
+==================================================
+HOW TO PLAY
+==================================================
+
+Create a tutorial explaining:
+
+- How pieces move
+- How captures work
+- Mandatory capture
+- Multiple captures
+- King promotion
+- King movement
+- How to win
+
+Make it simple and understandable.
+
+==================================================
+APP ICON
+==================================================
+
+Create an ORIGINAL professional app icon for mr.Checkers.
+
+Suggested design:
+
+- Modern red and black checkers pieces
+- Premium game style
+- Simple recognizable design
+- Good visibility at small Android icon sizes
+- No copied/copyrighted logo
+
+Use the icon as the Android application icon.
+
+Make it easy to replace later by keeping the icon assets organized.
+
+==================================================
+SPLASH SCREEN
+==================================================
+
+Create a professional splash screen showing:
+
+mr.Checkers
+
+Then open the main menu.
+
+Do not make the splash screen unnecessarily long.
+
+==================================================
+ABOUT
+==================================================
+
+Create an About page:
+
+mr.Checkers
+
+A modern offline checkers game.
+
+Created by Azizbek
+Copyright © 2026 Azizbek
+Version 1.0.0
+
+Include project information and credits where appropriate.
+
+==================================================
+AUTHORSHIP / PROJECT HISTORY
+==================================================
+
+Make the project easy to document as created by Azizbek.
+
+Create:
+
+README.md
+CHANGELOG.md
+PLAY_STORE.md
+
+README.md must include:
+
+- Project name
+- Author
+- Copyright
+- Description
+- Features
+- Game rules
+- AI information
+- How to run
+- How to test
+- Android build instructions
+
+CHANGELOG.md:
+
+v1.0.0
+- Initial release
+- Full checkers gameplay
+- AI
+- Local multiplayer
+- Statistics
+- Settings
+- Sound
+- Save system
+
+PLAY_STORE.md must contain:
+
+- App name
+- Short description
+- Full Google Play description
+- Category suggestion
+- Screenshot guidance
+- Privacy/Data Safety guidance
+- Release information
+
+Do not create fake evidence of ownership.
+
+==================================================
+OFFLINE / PRIVACY
+==================================================
+
+The game must work completely offline.
+
+No login required.
+
+No online server required for gameplay.
+
+No unnecessary permissions.
+
+Do not access:
+
+- Contacts
+- Location
+- Camera
+- Microphone
+- SMS
+
+unless absolutely necessary, which it should not be.
+
+Do not collect personal information.
+
+Do not include hidden network requests.
+
+==================================================
+ANDROID
+==================================================
+
+Prepare the project for Android.
+
+Use:
+
+Application name: mr.Checkers
+Package ID: com.azizbek.mrcheckers
+
+Prepare for:
+
+- Debug APK
+- Release APK
+- Android App Bundle (.aab)
+
+The project must be suitable for Google Play.
+
+Do not hard-code:
+
+- Passwords
+- API keys
+- Signing secrets
+- Private credentials
+
+Provide clear instructions for creating a release keystore and signing the app safely.
+
+==================================================
+GOOGLE PLAY
+==================================================
+
+Prepare the project for Google Play publication.
+
+Include guidance for:
+
+- App icon
+- Screenshots
+- App description
+- Short description
+- Category
+- Privacy policy/data safety information
+- Content rating
+- Release AAB
+- Version code/version name
+
+Do not claim that the app has already been published.
+
+==================================================
+TESTING
+==================================================
+
+Actually test the project before declaring it finished.
+
+Test:
+
+- Board initialization
+- Piece movement
+- Illegal movement
+- Mandatory capture
+- Multiple captures
+- King promotion
+- King movement
+- Win detection
+- Draw detection
+- AI Easy
+- AI Medium
+- AI Hard
+- AI captures
+- AI multiple captures
+- Restart
+- Rematch
+- Pause
+- Save/load
+- Statistics
+- Reset statistics
+- Settings
+- Sound
+- Vibration
+- Themes
+- Tutorial
+- About page
+- Responsive UI
+
+Fix all errors and crashes.
+
+Do not leave broken buttons.
+
+Do not leave placeholder screens.
+
+Do not leave unfinished core features.
+
+==================================================
+CODE QUALITY
+==================================================
+
+Use a clean project structure.
+
+Separate:
+
+- UI
+- Game engine
+- Board logic
+- Piece logic
+- AI
+- Storage
+- Statistics
+- Settings
+- Audio
+- Android configuration
+
+Use readable names and maintainable code.
+
+Add comments where useful.
+
+Do not put everything into one huge file.
+
+==================================================
+REPLIT
+==================================================
+
+You are working inside Replit.
+
+First inspect the existing project.
+
+If empty, create the entire project from scratch.
+
+If files already exist, preserve useful work where possible.
+
+Actually create and modify the files.
+
+Run the application and tests.
+
+Fix errors before finishing.
+
+Do not simply explain what I should code.
+
+Build the project yourself.
+
+==================================================
+FINAL REQUIREMENT
+==================================================
+
+The final result must be a REAL playable Android checkers game called:
+
+mr.Checkers
+
+with:
+
+- Real 8x8 gameplay
+- AI
+- 2-player mode
+- Mandatory captures
+- Multiple captures
+- Kings
+- Win/draw detection
+- Animations
+- Sounds
+- Vibration
+- Statistics
+- Save/continue
+- Settings
+- Light/Dark/System theme
+- Tutorial
+- About page
+- Original app icon
+- Splash screen
+- Offline operation
+- Author information
+- README
+- CHANGELOG
+- Google Play preparation
+- APK/AAB build configuration
+
+After completing the project, explain:
+
+1. What files were created.
+2. How to run the game.
+3. How to test it.
+4. How to generate APK.
+5. How to generate AAB.
+6. How to sign the release.
+7. What is still required before publishing to Google Play.
+
+Do not claim a feature works unless you actually tested it.
